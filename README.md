@@ -12,42 +12,41 @@
 就已經是難能可貴的了。
 </p>
 
-
 ## Projects
 
 ### [PathBSR](https://github.com/marksu1104/PathBSR)
 **Sparse Knowledge Graph Completion · Master's Thesis**
 
-Training-free and interpretable sparse KGC using **proxy retrieval, relation-path reasoning, frequency evidence, and structural verification**.
+A training-free and interpretable approach to sparse KGC. Uses **BM25 structural proxy retrieval**, relation-path rules, and graph structure to predict missing links; evaluated on **six public datasets**.
 
-`Python` `Knowledge Graph Completion` `Sparse Knowledge Graph` `BM25` `Retrieval & Ranking` `Path Mining`
+`Python` `Knowledge Graph Completion` `BM25` `Graph Reasoning`
+
+---
+
+### [PageCiteRAG](https://github.com/marksu1104/PageCiteRAG)
+**Bilingual Document QA & Agent**
+
+A document question-answering system combining **BM25 and dense retrieval** with source-linked citations. Includes a **LangChain reading agent**; ongoing evaluation examines detailed explanations, document-wide QA, and token efficiency.
+
+`Python` `RAG` `LangChain` `BM25` `Dense Retrieval` `Citations`
 
 ---
 
 ### [VolleyFlow](https://github.com/marksu1104/volleyflow)
-**Volleyball Club Management System**
+**LINE-based Volleyball Team Management**
 
-Built for a real volleyball group to manage **attendance, leave, guests, waitlists, billing, and payments** with deterministic business rules.
+Developed and deployed for a real volleyball team. Automates **sign-ups, leave, waitlist promotion, and fee settlement**, with a FastAPI/PostgreSQL backend, LINE integration, and a web frontend.
 
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `pytest` `LINE LIFF`
-
----
-
-### [QA_Rag](https://github.com/marksu1104/QA_Rag)
-**Chinese Document Retrieval**
-
-Document processing and retrieval experiments comparing **BM25, embedding-based retrieval, and hybrid retrieval** on Chinese PDF documents.
-
-`Python` `RAG` `BM25` `Embeddings` `LlamaIndex` `ChromaDB` `OCR`
+`Python` `FastAPI` `PostgreSQL` `LINE LIFF` `LINE Messaging API`
 
 ---
 
 ### [ur3e_vla](https://github.com/marksu1104/ur3e_vla)
-**Robot VLA Simulation & Integration**
+**Robot Simulation & VLA Integration**
 
-UR3e simulation and data pipeline covering **scripted demonstrations, RLDS/TFDS dataset construction, OpenVLA experiments, and sim-to-real integration**.
+Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tuning** for UR3e. Ongoing integration includes a Unity-facing remote experiment interface for simulation streaming, grasp tasks, and real/sim arm-state synchronization.
 
-`Python` `Isaac Sim` `Isaac Lab` `OpenVLA` `ROS 2` `MoveIt Servo` `Robot Simulation`
+`Python` `Isaac Lab` `Isaac Sim` `OpenVLA` `ROS 2` `FastAPI`
 
 ---
 
@@ -67,19 +66,17 @@ UR3e simulation and data pipeline covering **scripted demonstrations, RLDS/TFDS 
 
 ## Education
 
-- **National Tsing Hua University (NTHU)**
-  - M.S., Industrial Engineering and Engineering Management
-  - TSMC–NTHU Intelligent Manufacturing Program
-  - Algorithms & Combinatorial Optimization Lab
-
-- **National Yang Ming Chiao Tung University (NYCU)**
-  - B.S., Industrial Engineering and Management
-  - Interdisciplinary Program in Artificial Intelligence
+- **National Tsing Hua University (NTHU)** — M.S., Industrial Engineering and Engineering Management
+  - TSMC–NTHU Intelligent Manufacturing Program · Algorithms & Combinatorial Optimization Lab
+- **National Yang Ming Chiao Tung University (NYCU)** — B.S., Industrial Engineering and Management
+  - Interdisciplinary Program in Artificial Intelligence (Management Track)
 
 ## Experience
 
-- **USIG / Swanson Plastic**
-  - Summer Intern, Quality Assurance
+- **TSMC Smart Manufacturing Workshop (2025)** — Cart scheduling optimization.
+- **E.SUN AI Open Challenge (2024)** — Chinese financial-document retrieval.
+- **Swanson Plastics (USI Group) (2023)** — Quality Assurance Intern.
+- **National Smart Manufacturing Big Data Competition (2023)** — Final Top 20; wafer image classification.
 
 ## Technical Skills
 
@@ -87,17 +84,23 @@ UR3e simulation and data pipeline covering **scripted demonstrations, RLDS/TFDS 
   <img src="https://skillicons.dev/icons?i=python,cpp,r,matlab,cs,php,html,pytorch,fastapi,postgres,mysql,git,ros&perline=15" />
 </p>
 
-**Languages**  
-`Python` · `C/C++` · `R` · `SQL` · `MATLAB` · `Kotlin` · `C#` · `VBA` · `PHP` · `HTML`
+**Programming Languages**  
+`Python` · `C/C++` · `R` · `SQL` · `MATLAB` · `PHP` · `C#` · `Kotlin` · `VBA`
 
-**AI / ML & Robotics**  
-`PyTorch` · `OpenVLA` · `LLM` · `RAG` · `ROS 2` · `MoveIt Servo` · `Isaac Lab`
+**ML & DL**  
+`Machine Learning` · `Deep Learning` · `KGC` · `PyTorch` · `scikit-learn`
 
-**Data & Application Development**  
-`FastAPI` · `PostgreSQL` · `MySQL` · `SQLAlchemy` · `Pydantic`
+**LLM & Agents**  
+`RAG` · `LangChain` · `LlamaIndex`
 
-**Optimization & Engineering Tools**  
-`CPLEX` · `FlexSim` · `Minitab`
+**Backend & Data**  
+`FastAPI` · `PostgreSQL` · `MySQL` · `SQLite` · `ChromaDB`
+
+**Robotics**  
+`Isaac Lab` · `Isaac Sim` · `ROS 2` · `MoveIt Servo` · `OpenVLA`
+
+**Optimization**  
+`CPLEX` · `Metaheuristics`
 
 **Development**  
 `Git` · `pytest`
