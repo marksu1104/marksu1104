@@ -26,9 +26,18 @@ A training-free and interpretable approach to sparse KGC. Uses **BM25 structural
 ### [PageCiteRAG](https://github.com/marksu1104/PageCiteRAG)
 **Bilingual Document QA & Agent**
 
-A document question-answering system combining **BM25 and dense retrieval** with source-linked citations. Includes a **LangChain reading agent**; ongoing evaluation examines detailed explanations, document-wide QA, and token efficiency.
+Ask questions about a paper on your own computer. Every answer quotes the source text, checked word for word, with its page number. Combines **BM25 and dense retrieval** with reranking, a **LangChain evidence agent** for multi-step questions, and an **MCP server**. On 300 fresh questions, a free local 9B model scored 77% correct versus 79% for GPT-4o-mini reading the whole document, with fewer wrong answers (5.7% versus 9.3%).
 
-`Python` `RAG` `LangChain` `BM25` `Dense Retrieval` `Citations`
+`Python` `RAG` `LangChain` `MCP` `Ollama` `BM25` `Dense Retrieval` `Citations`
+
+---
+
+### [Cart Scheduling Optimization](https://github.com/marksu1104/cart-scheduling-optimization)
+**Wafer Cart Pickup & Delivery · TSMC Smart Manufacturing Workshop**
+
+Schedules wafer lots onto carts so each lot is delivered before its Q-time runs out. A route-based **genetic algorithm + tabu search**, built on cheapest insertion, matches the proven optimum from **OR-Tools/SCIP** on the workshop data. On larger generated cases (up to 160 lots), it beat OR-Tools routing in 198 of 200 runs at the same running time.
+
+`Python` `Genetic Algorithm` `Tabu Search` `OR-Tools` `SCIP` `Vehicle Routing`
 
 ---
 
@@ -54,9 +63,9 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 <summary><b>Other projects</b></summary>
 <br>
 
-- **Predictive Maintenance / RUL**
-  - Sensor analysis, feature engineering, EWMA, time-series modeling
-  - BiLSTM + Attention and model evaluation
+- **[Predictive Maintenance / RUL](https://github.com/marksu1104/bilstm_rul)** — 1st place in the course Kaggle competition
+  - Aircraft engine remaining useful life from sensor time series
+  - Sensor cleanup, EWMA smoothing, trend features, BiLSTM + Attention, K-fold by engine
 
 - **Manufacturing Optimization & Scheduling**
   - Mathematical programming and production scheduling
@@ -73,7 +82,7 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 
 ## Experience
 
-- **TSMC Smart Manufacturing Workshop (2025)** — Cart scheduling optimization.
+- **TSMC Smart Manufacturing Workshop (2025)** — [Cart scheduling optimization](https://github.com/marksu1104/cart-scheduling-optimization).
 - **E.SUN AI Open Challenge (2024)** — Chinese financial-document retrieval.
 - **Swanson Plastics (USI Group) (2023)** — Quality Assurance Intern.
 - **National Smart Manufacturing Big Data Competition (2023)** — Final Top 20; wafer image classification.
@@ -91,7 +100,7 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 `Machine Learning` · `Deep Learning` · `KGC` · `PyTorch` · `scikit-learn`
 
 **LLM & Agents**  
-`RAG` · `LangChain` · `LlamaIndex`
+`RAG` · `LangChain` · `LlamaIndex` · `MCP` · `Ollama`
 
 **Backend & Data**  
 `FastAPI` · `PostgreSQL` · `MySQL` · `SQLite` · `ChromaDB`
@@ -100,10 +109,10 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 `Isaac Lab` · `Isaac Sim` · `ROS 2` · `MoveIt Servo` · `OpenVLA`
 
 **Optimization**  
-`CPLEX` · `Metaheuristics`
+`OR-Tools` · `SCIP` · `CPLEX` · `Metaheuristics (GA, Tabu Search)`
 
 **Development**  
-`Git` · `pytest`
+`Git` · `GitHub Actions` · `pytest` · `Playwright`
 
 ---
 
