@@ -32,15 +32,6 @@ Ask questions about a paper on your own computer. Every answer quotes the source
 
 ---
 
-### [Cart Scheduling Optimization](https://github.com/marksu1104/cart-scheduling-optimization)
-**Wafer Cart Pickup & Delivery · TSMC Smart Manufacturing Workshop**
-
-Schedules wafer lots onto carts so each lot is delivered before its Q-time runs out. A route-based **genetic algorithm + tabu search**, built on cheapest insertion, matches the proven optimum from **OR-Tools/SCIP** on the workshop data. On larger generated cases (up to 160 lots), it beat OR-Tools routing in 198 of 200 runs at the same running time.
-
-`Python` `Genetic Algorithm` `Tabu Search` `OR-Tools` `SCIP` `Vehicle Routing`
-
----
-
 ### [VolleyFlow](https://github.com/marksu1104/volleyflow)
 **LINE-based Volleyball Team Management**
 
@@ -59,6 +50,15 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 
 ---
 
+### [Cart Scheduling Optimization](https://github.com/marksu1104/cart-scheduling-optimization)
+**Wafer Cart Pickup & Delivery · TSMC Smart Manufacturing Workshop**
+
+Schedules wafer lots onto carts so each lot is delivered before its Q-time runs out. A route-based **genetic algorithm + tabu search**, built on cheapest insertion, matches the proven optimum from **OR-Tools/SCIP** on the workshop data. On larger generated cases (up to 160 lots), it beat OR-Tools routing in 198 of 200 runs at the same running time.
+
+`Python` `Genetic Algorithm` `Tabu Search` `OR-Tools` `SCIP` `Vehicle Routing`
+
+---
+
 <details>
 <summary><b>Other projects</b></summary>
 <br>
@@ -67,9 +67,17 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
   - Aircraft engine remaining useful life from sensor time series
   - Sensor cleanup, EWMA smoothing, trend features, BiLSTM + Attention, K-fold by engine
 
-- **Manufacturing Optimization & Scheduling**
-  - Mathematical programming and production scheduling
-  - CPLEX, metaheuristics, and manufacturing simulation
+- **[Job Shop Scheduling & Simulation](https://github.com/marksu1104/simulation-for-job-shop)** — simulation course project
+  - DMU benchmark instances: dispatching rules (FIFO, LIFO, remaining time) simulated in FlexSim
+  - CP-SAT model in OR-Tools and a genetic algorithm; OR-Tools came within 2.6% of the best known makespan
+
+- **[PDD Defect Classifier](https://github.com/marksu1104/PDD-defect-classifier)** — QA internship tool
+  - Reads printing-defect inspection (PDD) PDF reports and flags real defects versus false alarms
+  - Random forest defect-type classifier (99 of 110 test samples correct), Tkinter desktop app
+
+- **[facebook-crawler](https://github.com/marksu1104/facebook-crawler)**
+  - Tracks new posts in a Facebook group, matches custom keywords, and sends Telegram notifications
+  - FastAPI, Selenium, and a plain HTML/CSS/JavaScript control page
 
 </details>
 
@@ -83,8 +91,8 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 ## Experience
 
 - **TSMC Smart Manufacturing Workshop (2025)** — [Cart scheduling optimization](https://github.com/marksu1104/cart-scheduling-optimization).
-- **E.SUN AI Open Challenge (2024)** — Chinese financial-document retrieval.
-- **Swanson Plastics (USI Group) (2023)** — Quality Assurance Intern.
+- **E.SUN AI Open Challenge (2024)** — Chinese financial-document retrieval; later extended into [PageCiteRAG](https://github.com/marksu1104/PageCiteRAG).
+- **Swanson Plastics (USI Group) (2023)** — Quality Assurance Intern; built the [PDD defect classifier](https://github.com/marksu1104/PDD-defect-classifier).
 - **National Smart Manufacturing Big Data Competition (2023)** — Final Top 20; wafer image classification.
 
 ## Technical Skills
