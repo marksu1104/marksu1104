@@ -53,9 +53,9 @@ Isaac Lab grasping simulations, demonstration collection, and **OpenVLA fine-tun
 ### [Cart Scheduling Optimization](https://github.com/marksu1104/cart-scheduling-optimization)
 **Wafer Cart Pickup & Delivery · TSMC Smart Manufacturing Workshop**
 
-Schedules wafer lots onto carts so each lot is delivered before its Q-time runs out. A route-based **genetic algorithm + tabu search**, built on cheapest insertion, matches the proven optimum from **OR-Tools/SCIP** on the workshop data. On larger generated cases (up to 160 lots), it beat OR-Tools routing in 198 of 200 runs at the same running time.
+Schedules wafer lots onto carts so each lot is delivered before its Q-time runs out. A route-based **genetic algorithm + tabu search** matches the proven optimum on the workshop data, and beat **OR-Tools** routing in 191 of 200 runs at the same running time on cases of 40 to 160 lots. An exact **column generation** method proves the optimum for 80 lots with 4 per cart in about a minute. For larger carts, where exact methods cannot run, a **route pool search** guided by linear programming beat the GA in 14 of 16 runs on new data.
 
-`Python` `Genetic Algorithm` `Tabu Search` `OR-Tools` `SCIP` `Vehicle Routing`
+`Python` `Genetic Algorithm` `Tabu Search` `Column Generation` `OR-Tools` `HiGHS` `Vehicle Routing`
 
 ---
 
@@ -65,11 +65,11 @@ Schedules wafer lots onto carts so each lot is delivered before its Q-time runs 
 
 - **[Predictive Maintenance / RUL](https://github.com/marksu1104/bilstm_rul)** — 1st place in the course Kaggle competition
   - Aircraft engine remaining useful life from sensor time series
-  - Sensor cleanup, EWMA smoothing, trend features, BiLSTM + Attention, K-fold by engine
+  - Sensor cleanup, EWMA smoothing, sensor ratios, cumulative deviation, BiLSTM + Attention, K-fold by engine
 
 - **[Job Shop Scheduling & Simulation](https://github.com/marksu1104/simulation-for-job-shop)** — simulation course project
   - DMU benchmark instances: dispatching rules (FIFO, LIFO, remaining time) simulated in FlexSim
-  - CP-SAT model in OR-Tools and a genetic algorithm; OR-Tools came within 2.6% of the best known makespan
+  - CP-SAT model in OR-Tools and a genetic algorithm; OR-Tools came within 3.3% of the best known makespan
 
 - **[PDD Defect Classifier](https://github.com/marksu1104/PDD-defect-classifier)** — QA internship tool
   - Reads printing-defect inspection (PDD) PDF reports and flags real defects versus false alarms
